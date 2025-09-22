@@ -1,0 +1,110 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/pjS8tN53/tamim-i.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "rating": "4.5/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Right-arm off-break",
+    "price": "85,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/Z62gWqfM/sakib.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "rating": "5/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Left-arm orthodox",
+    "price": "95,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/B2jbPQxS/musfik.jpg",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "rating": "4/5",
+    "bating_style": "Right-handed",
+    "balling_style": "N/A",
+    "price": "75,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/vxJ0M8y8/taskin.jpg",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "rating": "4.5/5",
+    "bating_style": "Right-handed",
+    "balling_style": "Right-arm fast",
+    "price": "80,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/FbpNcKxq/mustafiz.jpg",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "rating": "4.5/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Left-arm fast-medium",
+    "price": "80,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/G4HdK8Bd/dawid.jpg",
+    "player_name": "Dawid Malan",
+    "player_country": "England",
+    "rating": "4/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Right-arm leg-break",
+    "price": "60,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/4RJRZG9F/navi.jpg",
+    "player_name": "Mohammad Nabi",
+    "player_country": "Afghanistan",
+    "rating": "4/5",
+    "bating_style": "Right-handed",
+    "balling_style": "Right-arm off-break",
+    "price": "55,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/1Ycwm7Z5/moeen.jpg",
+    "player_name": "Moeen Ali",
+    "player_country": "England",
+    "rating": "4.5/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Right-arm off-break",
+    "price": "70,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/6cmfP6Y9/alex.jpg",
+    "player_name": "Alex Hales",
+    "player_country": "England",
+    "rating": "4/5",
+    "bating_style": "Right-handed",
+    "balling_style": "Right-arm fast-medium",
+    "price": "65,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/2Yn1TQ51/paul.jpg",
+    "player_name": "Paul Stirling",
+    "player_country": "Ireland",
+    "rating": "3.5/5",
+    "bating_style": "Right-handed",
+    "balling_style": "Right-arm off-break",
+    "price": "40,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/VY9fPz1j/thisara.jpg",
+    "player_name": "Thisara Perera",
+    "player_country": "Sri Lanka",
+    "rating": "4/5",
+    "bating_style": "Left-handed",
+    "balling_style": "Right-arm medium-fast",
+    "price": "50,000 USD"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/dsQZHW5K/liton.jpg",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "rating": "4/5",
+    "bating_style": "Right-handed",
+    "balling_style": "N/A",
+    "price": "75,000 USD"
+  }
+]
